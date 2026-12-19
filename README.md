@@ -52,8 +52,6 @@ Folder locations can change as these tools update. If a skill doesn't show up, c
 - Revenue Leak Calculator: https://createmarketing.io/tools/revenue-leak-calculator/
 - Cost Per Sold Job Calculator: https://createmarketing.io/cost-per-sold-job/
 
-## GoHighLevel Revenue Sprint Snapshot
-Coming soon: a 1-click GoHighLevel snapshot with speed-to-lead follow-up, old-estimate reactivation, and a pipeline that tracks where revenue leaks. The link will be added here when it's ready.
 
 ## Other open-source projects worth knowing
 - [anthropics/skills](https://github.com/anthropics/skills): ready-made skills from Anthropic, the company behind Claude, including skills that create Word, PDF, and spreadsheet files. Good for seeing what skills can do beyond marketing.
